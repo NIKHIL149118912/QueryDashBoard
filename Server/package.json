@@ -1,0 +1,19 @@
+{
+	"name": "bi-dashboard-server",
+	"version": "1.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "node --watch index.js",
+		"start": "node index.js"
+	},
+	"dependencies": {
+		"@anthropic-ai/sdk": "^0.39.0",
+		"cors": "^2.8.5",
+		"dotenv": "^16.4.5",
+		"express": "^4.19.2",
+		"mongoose": "^8.4.0",
+		"multer": "^2.0.0",
+		"openai": "^6.32.0",
+		"papaparse": "^5.4.1"
+	}
+}
